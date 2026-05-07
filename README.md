@@ -10,7 +10,7 @@
 <!-- Contribution graph (use vetted graph host; fallback below) -->
 ![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=dmurthy-dev&theme=react-dark&area=true)
 
-## Hi, I’m Venkata Subrahmanya Dakshina Murthy 👋
+## Hi, I’m Vemuri Venkata Subrahmanya Dakshina Murthy 👋
 
 I’m a B.Tech Computer Science (AI & ML) student focused on **technical documentation**, **automation**, and **open-source contributor experience**.
 
